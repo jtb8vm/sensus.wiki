@@ -1,0 +1,3 @@
+# Using Xamarin Test Cloud with Sensus
+
+The [Xamarin Test Cloud](https://developer.xamarin.com/testcloud/) allows us to upload test to a vast collection of devices in order to cover the largest feasible set of combinations of hardware and software, namely phones and operating systems.  In order to use this valuable tool with Sensus, or any similar Xamarin mobile application, one must first have access to a Xamarin Test Cloud account.  
