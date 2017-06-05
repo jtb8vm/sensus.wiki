@@ -11,6 +11,6 @@ The [Xamarin Test Cloud](https://developer.xamarin.com/testcloud/) allows us to 
 - To test iOS, ensure that the Build Configuration is set to Debug | iPhone for the `Sensus.Tests.Cloud` project
 - To test Android, ensure that the Build Configuration is set to Release | Android for the `Sensus.Tests.Cloud` project
 
-- In the Unit Tests pad (see above) drill down through `Sensus` -> `Tests` -> `Cloud` -> `Tests` -> `TestApp` using the dropdown menu. Right Click `Test App` -> Run in Test Cloud
+- In the Unit Tests pad (see above) drill down through `Sensus` -> `Tests` -> `Cloud` -> `Tests` -> `TestApp` using the dropdown menu. Right Click `Test App` -> `Run in Test Cloud`
 
 This will initiate the process of deploying the unit tests to XTC.  If all is in order with your privileges, you will be redirected to a webpage where you can choose the target devices for the test run.  From here, you can monitor the progress and results of your test within the XTC dashboard online.  
