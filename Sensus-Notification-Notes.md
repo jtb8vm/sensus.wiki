@@ -25,8 +25,3 @@ In `push-notifications.json` :
 
 ]}
 ```
-
-Kron job to poll Amazon S3 for new on-deck notifications (code for future use):
-
-- use wget to poll S3:
-`[ec2-user ~]$ wget https://my_bucket.s3.amazonaws.com/path-to-file`
