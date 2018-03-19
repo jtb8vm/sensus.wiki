@@ -9,4 +9,4 @@ MYSQL DB, with following schema:
 ![](https://user-images.githubusercontent.com/9642167/37619808-ea150a32-2b90-11e8-9690-e9de56e826fe.png)
 
 Amazon S3 bucket for on-deck notifications:
-
+![](https://user-images.githubusercontent.com/9642167/37620153-cd28f770-2b91-11e8-882b-4bd948bbf61c.png)
