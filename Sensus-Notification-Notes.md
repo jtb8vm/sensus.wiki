@@ -25,3 +25,8 @@ In `push-notifications.json` :
 
 ]}
 ```
+
+Overall architecture:
+![](https://user-images.githubusercontent.com/9642167/37672150-b6441104-2c43-11e8-8619-707a6b28ea74.png)
+
+Currently trying to format S3 REST request to get push-notification data.
